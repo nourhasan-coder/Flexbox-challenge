@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+width: 100%;
+height: 70px;
+background-color:#3574E6 ;
+
+
+
+}
+
+aside{   
+display: flex;
+text-align: center;
+justify-content: space-around;
+line-height: 70px;
+color: #ffffff;
+} 
+
+button{
+height: 40px;
+width: 100px;
+color: #ffffff;
+background-color: #3574E6;
+border-radius: 15px ;
+border: 1px solid #214589 ;
+margin-left: 20px;
+
+
+
+}
+button:hover{
+    background-color: #9EC2FF;
+    color:#1144A0;
+}
+button:active{
+    color: #ffffff;
+}
+
+
+
+.body{
+width: 100%;
+height: 300px;
+background-color:#0151CC ;
+color: #ffffff;
+
+
+
+}
+
+div img{
+    width: 350px;
+    height: 270px;
+}
+.abody{  
+width: 85%;
+height: 250px;
+display: flex;
+align-items:center;
+
+}
+.aabody{
+width:90% ;
+height: 90px;
+display: flex;
+flex-direction: column;
+align-items:center;
+justify-content: space-evenly;
+line-height: 35px;
+gap: 40px;
+text-align: start;
+
+}
+p ,h1{
+    width: 500px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 110%;
+}
+
+.last{
+    width: 100%;
+    height:359px ;
+    background-color: #A1C3FF;
+    display: flex;
+    justify-content: center;
+       gap: 20px;
+       color: #ffffff;
+  
+}
+.llast{
+    width:250px ;
+    height: 120px;
+    font-size: 14px;
+    background-color:#0A52CB ;
+    position: relative;
+    top: 20px;
+    border-radius: 15px;
+    padding-left: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.lllast{
+    width:fit-content;
+  
+}
+h2{
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
